@@ -108,8 +108,8 @@ By applying the specified loadings along with the defined geometric and structur
 
 <table>
   <tr>
-    <td align="center"><b>Generative Design Process</b></td>
-    <td align="center"><b>Fusion Displacement</b></td>
+    <td align="center"><b>Von Mises Stress</b></td>
+    <td align="center"><b>Displacement</b></td>
   </tr>
   <tr>
     <td><img src="../media/10-generative-design-animation.gif" width="100%"></td>
