@@ -12,8 +12,12 @@ This project documents the design and development of an improved, optimised stru
 
 Below is the bed frame assembly being analysed.
 
-![Bed assembly overview](../media/01-bed-assembly-overview.jpg)
-![Bed assembly detail](../media/02-bed-assembly-detail.jpg)
+<table>
+  <tr>
+    <td><img src="../media/01-bed-assembly-overview.jpg" width="100%"></td>
+    <td><img src="../media/02-bed-assembly-detail.jpg" width="100%"></td>
+  </tr>
+</table>
 
 Due to the failure of the support pin at the base of the main strut, the strut is no longer adequately restrained against rotation about the axis of the beam support above it. As a result, when a sudden load is applied to either side of the bed, the main strut rotates, leading to a loss of structural stability and noticeable sagging in the middle of the bed.
 
@@ -79,8 +83,12 @@ After establishing the loadings and constraints involved, they were transferred 
 | Red Regions (Obstacle Geometry) | Empty space where material is not placed during generation of the outcome | Represents the main strut |
 | Yellow Regions (Starting Shape) | Initial body from which generation of the outcome starts | Initial design of bracket |
 
-![Generative design setup 1](../media/07-generative-design-setup-1.png)
-![Generative design setup 2](../media/08-generative-design-setup-2.png)
+<table>
+  <tr>
+    <td><img src="../media/07-generative-design-setup-1.png" width="100%"></td>
+    <td><img src="../media/08-generative-design-setup-2.png" width="100%"></td>
+  </tr>
+</table>
 
 ## Design Optimisation
 
@@ -98,8 +106,16 @@ By applying the specified loadings along with the defined geometric and structur
 | Max Displacement (mm) | 1.070 |
 | Minimum Factor of Safety | 2.442 |
 
-![Generative design animation](../media/10-generative-design-animation.gif)
-![Fusion displacement simulation](../media/11-fusion-displacement-simulation.gif)
+<table>
+  <tr>
+    <td align="center"><b>Generative Design Process</b></td>
+    <td align="center"><b>Fusion Displacement</b></td>
+  </tr>
+  <tr>
+    <td><img src="../media/10-generative-design-animation.gif" width="100%"></td>
+    <td><img src="../media/11-fusion-displacement-simulation.gif" width="100%"></td>
+  </tr>
+</table>
 
 Since this design was produced to satisfy specified loads and constraints using the Generative Design feature, the resulting geometry exhibits organic-looking and complex shapes. Although these shapes are optimised for strength, material efficiency and factor of safety, they present practical challenges when fabricating using additive manufacturing. Features such as thin walls, overhangs requiring supports, and regions with inaccessible areas make fabrication difficult or impossible without modification.
 
@@ -137,8 +153,12 @@ An additional strut (∅3 mm) was added to connect the base of the component to 
 
 Chamfers were added to minimise the occurrence of elephant's foot during additive manufacturing and to eliminate sharp edges. Fillets were incorporated to reduce stress concentrations and further remove sharp edges.
 
-![Chamfers and fillets 1](../media/16-chamfers-fillets-1.png)
-![Chamfers and fillets 2](../media/17-chamfers-fillets-2.png)
+<table>
+  <tr>
+    <td><img src="../media/16-chamfers-fillets-1.png" width="100%"></td>
+    <td><img src="../media/17-chamfers-fillets-2.png" width="100%"></td>
+  </tr>
+</table>
 
 ### Inclusion of Tolerances to Ensure Proper Fitting
 
@@ -148,8 +168,12 @@ An offset of 0.2 mm was applied on the walls in contact with the main strut (50 
 
 A radial offset of 0.05 mm was applied to the pin slots to achieve a tighter fit for the support pin. This reduces relative movement during loading.
 
-![Pin slot tolerance 1](../media/19-pin-slot-tolerance-1.png)
-![Pin slot tolerance 2](../media/20-pin-slot-tolerance-2.png)
+<table>
+  <tr>
+    <td><img src="../media/19-pin-slot-tolerance-1.png" width="100%"></td>
+    <td><img src="../media/20-pin-slot-tolerance-2.png" width="100%"></td>
+  </tr>
+</table>
 
 ## Simulation Verification
 
@@ -165,8 +189,16 @@ The edited version of the optimised design was simulated under the same loading 
 
 Results of the simulation are shown below.
 
-![SolidWorks stress simulation](../media/22-solidworks-stress-simulation.gif)
-![SolidWorks displacement simulation](../media/23-solidworks-displacement-simulation.gif)
+<table>
+  <tr>
+    <td align="center"><b>Von Mises Stress</b></td>
+    <td align="center"><b>Displacement</b></td>
+  </tr>
+  <tr>
+    <td><img src="../media/22-solidworks-stress-simulation.gif" width="100%"></td>
+    <td><img src="../media/23-solidworks-displacement-simulation.gif" width="100%"></td>
+  </tr>
+</table>
 
 By increasing the wall thickness of the optimised design and anchoring two angled cylindrical struts from the base of the component to the lower connection point, both the overall Von Mises stress and maximum displacement were reduced, while the safety factor increased. The differences in structural performance between the iterations are summarised below.
 
@@ -178,19 +210,28 @@ By increasing the wall thickness of the optimised design and anchoring two angle
 
 ## Finalised Optimised Bracket
 
-![Finalised bracket render 1](../media/24-finalised-bracket-render-1.png)
-![Finalised bracket render 2](../media/25-finalised-bracket-render-2.png)
-![Finalised bracket render 3](../media/26-finalised-bracket-render-3.png)
+<table>
+  <tr>
+    <td><img src="../media/24-finalised-bracket-render-1.png" width="100%"></td>
+    <td><img src="../media/25-finalised-bracket-render-2.png" width="100%"></td>
+    <td><img src="../media/26-finalised-bracket-render-3.png" width="100%"></td>
+  </tr>
+</table>
 
 Comparison of specifications between the three designs:
 
-1. Legacy Bracket (original design)
-2. Optimised Design (first iteration)
-3. Finalised Optimised Bracket
-
-![Comparison: legacy design](../media/27-comparison-legacy-design.png)
-![Comparison: optimised design](../media/28-comparison-optimised-design.png)
-![Comparison: finalised design](../media/29-comparison-finalised-design.png)
+<table>
+  <tr>
+    <td align="center"><b>Legacy Design</b></td>
+    <td align="center"><b>Optimised Design</b></td>
+    <td align="center"><b>Finalised Optimised Design</b></td>
+  </tr>
+  <tr>
+    <td><img src="../media/27-comparison-legacy-design.png" width="100%"></td>
+    <td><img src="../media/28-comparison-optimised-design.png" width="100%"></td>
+    <td><img src="../media/29-comparison-finalised-design.png" width="100%"></td>
+  </tr>
+</table>
 
 | Criteria | Legacy Design | Optimised Design | Finalised Optimised Design |
 |---|---|---|---|
