@@ -4,7 +4,7 @@ Redesign of a failed bed-frame support bracket using static simulation and gener
 
 ## Summary
 
-The original bracket supporting a bed frame's main strut failed after fatigue-related delamination. This project re-analysed the real-world loads on the strut, then used **Autodesk Fusion 360's Generative Design** — guided by a **SolidWorks static simulation** — to produce a stronger, lighter, manufacturable replacement.
+The original bracket supporting a bed frame's main strut failed after fatigue-related delamination. This project re-analysed simplified real-world loads on the strut, then used **Autodesk Fusion 360's Generative Design** — guided by a **SolidWorks static simulation** — to produce a stronger, lighter, manufacturable replacement.
 
 ## Key Results
 
